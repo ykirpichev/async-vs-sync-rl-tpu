@@ -4,6 +4,8 @@ Async vs sync RL fine-tuning of Qwen3.5-2B on AIME math problems, on Google TPU 
 
 **Live page:** https://ykirpichev.github.io/async-vs-sync-rl-tpu/
 
+Follow-up study: [Multi-teacher on-policy distillation (MOPD) on TPU v6e](https://ykirpichev.github.io/mopd-tpu/).
+
 ## TL;DR
 
 - Async at lag 1 is about 1.7× faster than sync (204–211 vs 359.7 s/step), with no detectable accuracy difference.
