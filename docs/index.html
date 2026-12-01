@@ -519,7 +519,7 @@ pre {
 <details>
 <summary>Provenance and reproduction</summary>
 <ul>
-<li><strong>Code:</strong> branch <span class="mono">cursor/qwen38-async-vs-sync-rl-bc4a</span>, under <span class="mono">rl/</span> (<span class="mono">qrl/</span> for rollout, learner, eval, analysis and stats; <span class="mono">rl/tpu/</span> for drivers).</li>
+<li><strong>Code:</strong> <a href="https://github.com/ykirpichev/async-vs-sync-rl-tpu/tree/main/rl"><span class="mono">rl/</span> in the GitHub repository</a> (Apache-2.0; <span class="mono">qrl/</span> for rollout, learner, eval, analysis and stats; <span class="mono">rl/tpu/</span> for drivers).</li>
 <li><strong>Round 1:</strong> results commit <span class="mono">2cea2a9</span>; data in <span class="mono">rl/results/qwen35-2b-aime/</span>. Flex-start v6e-4 <span class="mono">ct6e-standard-4t</span>, asia-northeast1-b.</li>
 <li><strong>Round 2 (plan90):</strong> results commit <span class="mono">df381ca</span>; data in <span class="mono">rl/results/plan90/</span>. VMs <span class="mono">qrl-bc4a-s-ew4a</span> (europe-west4-a, pair p1) and <span class="mono">qrl-bc4a-s-as1c</span> (asia-south1-c, pairs p2 then p3). Analysis: <span class="mono">qrl.report_plan90</span>.</li>
 <li><strong>Round 3 (plan25k1):</strong> results commit <span class="mono">2f9ce9b</span>; data in <span class="mono">rl/results/plan25k1/</span>. VM <span class="mono">qrl-bc4a-x2-ew4a</span> (europe-west4-a). Analysis: <span class="mono">qrl.report_plan25k1</span>.</li>
@@ -548,7 +548,7 @@ python -m qrl.plots --runs &lt;run dirs&gt; --evals &lt;eval jsons&gt; --out &lt
 
 <footer class="footer">
 <p>Follow-up study: <a href="https://ykirpichev.github.io/mopd-tpu/">Multi-teacher on-policy distillation (MOPD) on TPU v6e</a>.</p>
-<p>Engineering study for TPU Builders, not a peer-reviewed paper. Numbers come from branch <span class="mono">cursor/qwen38-async-vs-sync-rl-bc4a</span>, under <span class="mono">rl/results/</span>.</p>
+<p>Engineering study for TPU Builders, not a peer-reviewed paper. Code: <a href="https://github.com/ykirpichev/async-vs-sync-rl-tpu">github.com/ykirpichev/async-vs-sync-rl-tpu</a>. Numbers come from the raw per-run results under <span class="mono">rl/results/</span>, which are not published yet.</p>
 </footer>
 </main>
 </body>

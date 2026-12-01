@@ -1,0 +1,7 @@
+Copyright 2026 Yury Kirpichev
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The code trains and evaluates GRPO fine-tunes of Qwen/Qwen3.5-2B
+(https://huggingface.co/Qwen/Qwen3.5-2B), Copyright Alibaba Cloud, licensed under
+the Apache License, Version 2.0. No Qwen weights are included in this repository.
